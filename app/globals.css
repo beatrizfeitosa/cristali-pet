@@ -32,4 +32,4 @@ blockquote, figure img, figure a { border-radius: 0; }
 figure a { box-shadow: 4px 4px 0 #3b2f3f; }
 footer.end { max-width: 712px; margin: 20px auto 0; padding: 16px; border-top: 1px solid #5b2d6e33; font-size: 14px; }
 footer.end a { color: #5b2d6e; font-weight: 700; }
-footer.end small { opacity: .7; }
+footer.end small { font-size: inherit; opacity: .7; }
