@@ -28,7 +28,7 @@ export default function Page() {
       <header>
         <h1>Amor de verdade é responsabilidade</h1>
         <p>Guia de guarda responsável, adoção e proteção de cães e gatos</p>
-        <img src="/capa.jpg" alt="Cachorro e gato dormindo juntos" />
+        <img className="pixel" src="/noite.png" alt="Cachorro e gato em pixel art numa noite estrelada" />
         <p>Um compromisso com a vida, todos os dias.</p>
       </header>
       <div className="wrap">
@@ -39,11 +39,8 @@ export default function Page() {
           </details>
         ))}
       </div>
-      <footer className="mint">
-        <h2>Proteger os animais é um compromisso diário.</h2>
-        <p>Seja parte dessa mudança. Adote com responsabilidade, identifique, castre com orientação veterinária e proteja.</p>
-        <b>@cristali.pet</b>
-        <p><small>Material educativo.</small></p>
+      <footer className="end">
+        🐾 <a href="https://instagram.com/cristali.pet" target="_blank" rel="noopener">@cristali.pet</a> · <small>Material educativo</small>
       </footer>
     </main>
   );

@@ -1,7 +1,8 @@
-@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap");
 @import "tailwindcss";
+@font-face { font-family: Coolvetica; src: url("/Coolvetica_Rg.otf") format("opentype"); font-display: swap; }
 body { background: #faf9f7; color: #3b2f3f; font: 16px/1.65 Nunito, sans-serif; }
-h1, h2, summary { font-family: Fredoka, sans-serif; }
+h1, h2, summary { font-family: Coolvetica, sans-serif; }
 header { background: #fbf1e8; text-align: center; padding: clamp(24px, 6vw, 56px) 16px; }
 h1 { color: #5b2d6e; font-size: clamp(28px, 6vw, 44px); line-height: 1.2; }
 header img { width: min(100%, 560px); margin: 16px auto; border-radius: 24px; }
@@ -20,3 +21,15 @@ footer { text-align: center; padding: 28px 16px; margin-top: 20px; }
 #pet { border: 3px dotted #5b2d6e; }
 .wrap { max-width: 760px; margin: auto; padding: 20px 24px; }
 .gray { background: #e9e9ec; }
+
+/* pixel art */
+h1, h2, summary { font-weight: 400; }
+h2 { font-size: 20px; }
+summary { font-size: 21px; }
+header img.pixel { image-rendering: pixelated; border-radius: 0; border: 0; box-shadow: none; }
+details { border-radius: 0; border: 3px solid #5b2d6e; box-shadow: 5px 5px 0 #5b2d6e; margin-bottom: 16px; }
+blockquote, figure img, figure a { border-radius: 0; }
+figure a { box-shadow: 4px 4px 0 #3b2f3f; }
+footer.end { max-width: 712px; margin: 20px auto 0; padding: 16px; border-top: 1px solid #5b2d6e33; font-size: 14px; }
+footer.end a { color: #5b2d6e; font-weight: 700; }
+footer.end small { opacity: .7; }

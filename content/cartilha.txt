@@ -22,6 +22,8 @@ Tempo: você consegue oferecer atenção, rotina e companhia?
 Espaço: sua casa pode ser adaptada para recebê-lo com segurança?
 Orçamento: consegue arcar com alimentação, vacinas, vermifugação, castração e atendimento veterinário?
 Família: todas as pessoas da casa estão de acordo?
+## Abandono e maus-tratos
+Abandonar ou maltratar é crime, e envenenar também. Para cães e gatos, a pena é de dois a cinco anos de prisão, multa e proibição da guarda. Denuncie à Polícia Civil ou, em flagrante, ligue 190.
 ## Um compromisso para a vida
 Mudanças, viagens, mudança de casa e chegada de filhos fazem parte da vida. Planeje para que o animal continue sendo cuidado e faça parte da família.
 > “A responsabilidade não termina quando a adoção é concluída. Ela começa ali.”
@@ -49,7 +51,7 @@ A castração ajuda a prevenir ninhadas não planejadas e contribui para reduzir
 ## Como organizar a adoção
 Sempre que possível, entregue o animal já castrado. Quando ele ainda for muito jovem para o procedimento, registre por escrito o compromisso de castração para quando houver liberação veterinária. Como referência geral, costuma ser feita entre 4 e 6 meses, mas a idade adequada deve ser definida pelo médico-veterinário conforme cada animal.
 ## Comprove e acompanhe
-Combine prazo e forma de apresentação do comprovante. Se quiser, peça uma caução, devolvida após a comprovação, desde que isso esteja claro e acordado entre as partes.
+Combine prazo e forma de apresentação do comprovante.
 Importante: não substitua a avaliação veterinária por uma idade fixa. Porte, saúde e condições individuais podem influenciar a recomendação.
 > “Prevenir ninhadas indesejadas é proteger os animais que já precisam de um lar.”
 # blue|c5|05 · Cuidados essenciais com os gatos
@@ -67,7 +69,12 @@ Não grite nem corra atrás. Um animal assustado pode morder, arranhar ou fugir 
 Leve-o a uma clínica veterinária para verificar a existência de microchip. A leitura costuma ser rápida; confirme previamente se o serviço está disponível.
 ## Ajude a encontrar o tutor
 Faça fotos e divulgue em grupos do bairro, redes sociais e cartazes. Guarde um detalhe não divulgado — como uma cicatriz, marca ou número do chip — para ajudar a confirmar a identidade de quem reclamar o animal.
-> Antes de entregar, peça provas: fotos antigas, carteira de vacinação e características que só o tutor saberia. Não presuma abandono. Gatos comunitários podem ter a ponta da orelha cortada como sinal de castração; pergunte na região antes de recolher. Se não puder acolher, procure ONGs, protetores ou o serviço municipal de bem-estar animal.
+## Antes de entregar
+Peça provas: fotos antigas, carteira de vacinação e características que só o tutor saberia.
+## Gatos comunitários
+A ponta da orelha cortada pode indicar castração. Pergunte na região antes de recolher e não presuma abandono.
+## Não pode acolher?
+Procure ONGs, protetores ou o serviço municipal de bem-estar animal.
 # lilac|c7|07 · Meu pet sumiu! O que fazer?
 As primeiras horas são importantes. Organize a busca, peça ajuda e mantenha as informações consistentes para facilitar o reencontro.
 ## Comece pela vizinhança
@@ -84,6 +91,8 @@ O microchip precisa estar associado a dados corretos e atualizados do responsáv
 ## Plaquinha na coleira
 Inclua o nome do animal e dois telefones de contato. Existem modelos com QR Code. Para gatos, prefira coleiras com fecho de segurança, que se soltam caso enrosquem.
 !foto
+## SinPatinhas
+É o cadastro nacional de cães e gatos, gratuito e voluntário, feito com a conta gov.br. Ele gera uma carteirinha com QR Code que pode ser presa à coleira.
 ## Mantenha tudo atualizado
 Guarde no celular fotos recentes e nítidas, de vários ângulos. Revise os telefones cadastrados e confira regularmente o ajuste da coleira ou do peitoral.
 > “Chip, plaquinha e portão fechado: o trio da proteção.”
@@ -93,8 +102,12 @@ Fugas e contato com substâncias perigosas podem ser prevenidos com barreiras f�
 Mantenha portões e grades fechados. Portões vazados podem permitir contato com a rua, exposição a venenos ou provocações. Considere fechamento até a altura do animal ou tela/chapa na parte inferior. Evite deixar o pet sozinho em quintal voltado para a rua.
 ## Supervisione e previna
 Câmeras na frente da casa podem ajudar na prevenção e no registro de ocorrências. Nos passeios, observe o que o animal fareja ou tenta pegar. Treine comandos como “não pegue” e “larga”. Converse com vizinhos para prevenir conflitos, inclusive relacionados a latidos.
+## Fogos de artifício
+Nos dias de fogos, deixe o animal dentro de casa, com portas e janelas fechadas, um esconderijo confortável e identificação na coleira.
+## Calor
+Nunca deixe o animal no carro. Ofereça sombra e água e evite passeios com o chão quente.
 ## Atenção aos gatos
-Use telas em janelas, sacadas e varandas. Manter os gatos em ambiente interno protegido reduz riscos de atropelamento, brigas, doenças como FIV/FeLV e envenenamento.
+Manter os gatos em ambiente interno protegido reduz riscos de atropelamento, brigas, doenças como FIV/FeLV e envenenamento.
 > Mantenha venenos para ratos e lesmas, adubos, medicamentos e plantas potencialmente tóxicas fora do alcance. Lírios, veneno de rato e remédios humanos, como paracetamol, são riscos para gatos. Nunca medique sem orientação veterinária.
 # peach|c10|10 · Suspeita de envenenamento: aja rápido
 Envenenamento é uma emergência veterinária. Se houver suspeita de ingestão ou contato com uma substância tóxica, não espere os sintomas piorarem.
@@ -104,5 +117,5 @@ Salivação intensa, vômitos, tremores, convulsões, fraqueza e gengivas pálid
 Procure imediatamente atendimento veterinário — de preferência em serviço 24 horas. Se possível, leve uma amostra ou embalagem do que o animal pode ter ingerido, sem se expor ao produto.
 ## O que não fazer
 Não ofereça remédios caseiros e não provoque vômito sem orientação profissional. Algumas medidas podem agravar o quadro.
-Registre boletim de ocorrência quando houver suspeita de envenenamento intencional. Envenenar animais é crime.
+Registre boletim de ocorrência quando houver suspeita de envenenamento intencional.
 > “Na dúvida, procure atendimento veterinário imediatamente.”
